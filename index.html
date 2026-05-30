@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneakers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <button class="hamburger" id="hamburgerBtn">
+      <img src="assets/icon-menu.svg" alt="Menu">
+    </button>
+
+    <a href="#" class="logo">
+      <img src="assets/logo.svg" alt="Sneakers">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="nav-actions-wrap">
+        <button class="cart-btn" id="cartBtn">
+          <img src="assets/icon-cart.svg" alt="Cart">
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <div class="cart-dropdown" id="cartDropdown">
+          <p class="cart-dropdown-header">Cart</p>
+          <div id="cartContents">
+            <p class="cart-empty">Your cart is empty.</p>
+          </div>
+          <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+
+      <div class="avatar">
+        <img src="assets/image-avatar.png" alt="User avatar">
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">
+      <img src="assets/icon-close.svg" alt="Close">
+    </button>
+    <ul>
+      <li><a href="#">Collections</a></li>
+      <li><a href="#">Men</a></li>
+      <li><a href="#">Women</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main class="main">
+    <section class="gallery">
+      <div class="main-image-wrap" id="mainImageWrap">
+        <img src="assets/image-product-1.jpg" alt="Fall Limited Edition Sneakers" id="mainImage">
+        <button class="gallery-prev" id="galleryPrev">
+          <img src="assets/icon-previous.svg" alt="Previous">
+        </button>
+        <button class="gallery-next" id="galleryNext">
+          <img src="assets/icon-next.svg" alt="Next">
+        </button>
+      </div>
+
+      <div class="thumbnails" id="thumbnails">
+        <div class="thumb active" data-index="0">
+          <img src="assets/image-product-1-thumbnail.jpg" alt="Product thumbnail 1">
+        </div>
+        <div class="thumb" data-index="1">
+          <img src="assets/image-product-2-thumbnail.jpg" alt="Product thumbnail 2">
+        </div>
+        <div class="thumb" data-index="2">
+          <img src="assets/image-product-3-thumbnail.jpg" alt="Product thumbnail 3">
+        </div>
+        <div class="thumb" data-index="3">
+          <img src="assets/image-product-4-thumbnail.jpg" alt="Product thumbnail 4">
+        </div>
+      </div>
+    </section>
+
+    <section class="product-info">
+      <p class="brand-label">Sneaker Company</p>
+      <h1 class="product-title">Fall Limited Edition Sneakers</h1>
+      <p class="product-desc">These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.</p>
+
+      <div class="price-row">
+        <span class="price-current">$125.00</span>
+        <span class="discount-badge">50%</span>
+        <span class="price-original">$250.00</span>
+      </div>
+
+      <div class="num-cart">
+        <div class="num-control">
+          <button class="num-btn" id="numMinus" disabled>
+            <img src="assets/icon-minus.svg" alt="Decrease">
+          </button>
+          <span class="num-count" id="numCount">0</span>
+          <button class="num-btn" id="numPlus">
+            <img src="assets/icon-plus.svg" alt="Increase">
+          </button>
+        </div>
+
+        <button class="add-to-cart" id="addToCartBtn">
+          <img src="assets/icon-cart.svg" alt="">
+          Add to cart
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose">
+        <img src="assets/icon-close.svg" alt="Close">
+      </button>
+      <button class="lightbox-prev" id="lightboxPrev">
+        <img src="assets/icon-previous.svg" alt="Previous">
+      </button>
+      <button class="lightbox-next" id="lightboxNext">
+        <img src="assets/icon-next.svg" alt="Next">
+      </button>
+      <img src="" alt="Product image" id="lightboxImg">
+      <div class="lightbox-thumbs" id="lightboxThumbs"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
